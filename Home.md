@@ -18,7 +18,7 @@
 <tr>
 <td><a href="wiki/Feature-Guide">Feature Guide</a></td>
 <td><a href="wiki/Settings">Configuration Options</a></td>
-<td><a href="wiki/Development">Hacking the app</a></td>
+<td><a href="wiki/Development">Hacking the server</a></td>
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
 <tr>
