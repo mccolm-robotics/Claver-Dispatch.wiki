@@ -2,7 +2,7 @@
 <table role="table">
 <thead>
 <tr>
-<th>About Claver Mobile</th>
+<th>About the Claver Dispatch Server</th>
 <th>Settings</th>
 <th>Development</th>
 <th>Technical Documentation</th>
