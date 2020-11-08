@@ -1,4 +1,4 @@
-Welcome to the Claver Mobile wiki!
+
 <table role="table">
 <thead>
 <tr>
