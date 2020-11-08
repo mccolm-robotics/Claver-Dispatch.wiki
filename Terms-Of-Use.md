@@ -1,0 +1,2 @@
+<p>The technical documentation in this wiki is published under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public Licence available at:</p>
+<p><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode" rel="nofollow">https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</a>.</p>
