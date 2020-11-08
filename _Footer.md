@@ -1,4 +1,4 @@
-<a class="internal present" href="Home">Home</a> <em>|</em> 
+<a class="internal present" href="Home">Home</a> <b>|</b> 
 <a class="internal present" href="Feature-Guide">Feature Guide</a> <em>|</em>
 <a class="internal present" href="Settings">Settings</a> <em>|</em>
 <a class="internal present" href="Development">Development</a> <em>|</em>
