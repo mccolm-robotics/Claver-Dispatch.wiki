@@ -1,3 +1,9 @@
+## Terminology
+* **Client Endpoint**: Refers to the web-portal interface or a Claver Board.
+* **Client Object**: Refers to the server's data object associated with each websocket connection.
+
+***
+
 ## Communication Transport Structure:
 > dictionary = {*[channel_type], *[endpoint], [message]}
 
@@ -18,5 +24,5 @@
 
 ### type:
 * **directive**: command actions for the client endpoint
-* **setting**: configuration value for client object
-* **display**: data
+* **setting**: configuration values for client object
+* **display**: data to be displayed by client endpoints
