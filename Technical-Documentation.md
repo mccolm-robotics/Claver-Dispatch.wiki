@@ -5,9 +5,9 @@
 ***
 ## Message Queue Setup (RabbitMQ)
 ### Exchanges
-* **claver.events**: Direct distribution by routing key
-* **claver.system**: Fanout distribution for general broadcast
-* **default_exchange**: Direct distribution by queue name
+* **claver.events**: Direct distribution by routing key (narrow broadcast)
+* **claver.system**: Fanout distribution (general broadcast)
+* **default_exchange**: Direct distribution by queue name (single delivery)
 
 ***
 
@@ -27,9 +27,12 @@
 ***
 
 ## Message Structure
-> dictionary = {[type], }
+> dictionary = {[type], [value]}
 
 ### type:
 * **directive**: command actions for the client endpoint (eg, restart) 
 * **setting**: configuration values for client object (eg, refresh_interval)
 * **display**: data to be displayed by client endpoints (eg, connected_boards)
+
+### value:
+* **restart**: command (directive)
