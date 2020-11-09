@@ -1,1 +1,22 @@
-pass
+## Communication Transport Structure:
+> dictionary = {*[channel_type], *[endpoint], [message]}
+
+(*[] are optional)
+
+### channel-type:
+* **direct**: Message is transferred directly to incoming_message() of websocket client object for processing
+* **deliver**: Sends message through message queue to inbox of client object 
+
+### endpoint (channel-type = 'deliver'):
+* **coupler**: Message is processed by client object
+* **client**: Message is passed directly to client endpoint without processing
+
+***
+
+## Message Structure
+> dictionary = {[type], }
+
+### type:
+* **directive**: command actions for the client endpoint
+* **setting**: configuration value for client object
+* **display**: data
