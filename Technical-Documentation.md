@@ -3,6 +3,13 @@
 * **Client Object**: Refers to the server's data object associated with each websocket connection.
 
 ***
+## Message Queue Setup (RabbitMQ)
+### Exchanges
+* **claver.events**: Direct distribution by routing key
+* **claver.system**: Fanout distribution for general broadcast
+* **default_exchange**: Direct distribution by queue name
+
+***
 
 ## Communication Transport Structure:
 > dictionary = {*[channel_type], *[endpoint], [message]}
