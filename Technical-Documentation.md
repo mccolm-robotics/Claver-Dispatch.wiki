@@ -23,6 +23,6 @@
 > dictionary = {[type], }
 
 ### type:
-* **directive**: command actions for the client endpoint
-* **setting**: configuration values for client object
-* **display**: data to be displayed by client endpoints
+* **directive**: command actions for the client endpoint (eg, restart) 
+* **setting**: configuration values for client object (eg, refresh_interval)
+* **display**: data to be displayed by client endpoints (eg, connected_boards)
