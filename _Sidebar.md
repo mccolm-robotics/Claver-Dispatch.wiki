@@ -1,4 +1,4 @@
-<strong>ABOUT CLAVER MOBILE</strong></p>
+<strong>ABOUT CLAVER DISPATCH</strong></p>
 <p><strong>Introduction</strong></p>
 <ul>
 <li><a href="Overview">Overview</a></li>
