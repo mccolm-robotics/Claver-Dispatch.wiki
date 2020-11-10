@@ -11,7 +11,7 @@
 
 ***
 
-## Communication Transport Structure:
+## Message Transport Structure:
 > dictionary = {*[channel_type], *[endpoint], [message]}
 
 (*[] are optional)
