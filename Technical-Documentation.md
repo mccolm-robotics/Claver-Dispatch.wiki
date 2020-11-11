@@ -14,7 +14,7 @@
 ## Message Transport Structure:
 > dictionary = {*[channel_type], *[endpoint], [message]}
 
-(*[] are optional)
+_note_: (`*[]` are optional)
 
 ### channel-type:
 * **direct**: Message is transferred directly to incoming_message() of websocket client object for processing
@@ -27,9 +27,9 @@
 ***
 
 ## Message Structure
-> dictionary = {<type>, <property>, <values=[<attribute>{parameter}]>}
+> `dictionary = {<type>, <property>, <values = {<attribute = parameters>}> }`
 
-> example: msg = {"type": "state", "property": "users", "values": {<args>} }
+_example_: `msg = {"type": "state", "property": "users", "values": {"count": 1}}`
 
 ### type:
 * **directive**: command actions for the client endpoint (eg, restart) 
