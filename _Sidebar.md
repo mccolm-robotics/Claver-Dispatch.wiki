@@ -6,8 +6,8 @@
 </ul>
 <p><strong>Technical Documentation</strong></p>
 <ul>
-<li><a href="Overview">Overview</a></li>
-<li><a href="Project-Roadmap">Roadmap</a></li>
+<li><a href="Overview">Terminology</a></li>
+<li><a href="Project-Roadmap">Setup</a></li>
 </ul>
 <p><strong>Thanks</strong></p>
 <ul>
