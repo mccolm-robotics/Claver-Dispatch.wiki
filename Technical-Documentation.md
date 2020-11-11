@@ -27,7 +27,8 @@
 ***
 
 ## Message Structure
-> dictionary = {[type], [value]}
+> dictionary = {<type>, <property>, <values=[<attribute>{parameter}]>}
+> example: msg = {"type": "state", "property": "users", "values":[
 
 ### type:
 * **directive**: command actions for the client endpoint (eg, restart) 
