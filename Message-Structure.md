@@ -25,6 +25,7 @@ _example_: `msg = {"type": "state", "property": "users", "values": {"count": 1}}
 
 ### property:
 * **users**: information about users ([dashboard](dashboard-messages))
+* **active_boards**: information about connected Claver Boards ([dashboard](dashboard-messages))
 
 ### values:
 * **restart**: command (directive)
