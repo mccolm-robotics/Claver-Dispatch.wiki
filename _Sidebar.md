@@ -7,6 +7,7 @@
 <strong><a href="Technical-Documentation">Technical Documentation</a></strong><BR>
 &nbsp;&nbsp;&nbsp;&bull; <a href="Terminology">Terminology</a><BR>
 &nbsp;&nbsp;&nbsp;&bull; <a href="Components">Components</a><BR>
+&nbsp;&nbsp;&nbsp;&bull; <a href="Message-Bus">Message Bus</a><BR>
 
 <strong>Thanks</strong><BR>
 &nbsp;&nbsp;&nbsp;&bull; Sponsors<BR>
