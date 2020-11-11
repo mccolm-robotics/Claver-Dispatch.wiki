@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&bull; <a href="Project-Roadmap">Roadmap</a><br>
 <BR>
 
-<strong><a href="wiki/Technical-Documentation">Technical Documentation</a></strong><BR>
+<strong><a href="Technical-Documentation">Technical Documentation</a></strong><BR>
 &nbsp;&nbsp;&nbsp;&bull; <a href="Terminology">Terminology</a><BR>
 &nbsp;&nbsp;&nbsp;&bull; <a href="Components">Components</a><BR>
 
