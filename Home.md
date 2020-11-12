@@ -1,8 +1,10 @@
 ### Claver Ecosystem:
 * [Dispatch Server](https://github.com/mccolm-robotics/Claver-Dispatch/wiki/Feature-Guide)
-* Web portal
+* [Web Portal](https://github.com/mccolm-robotics/ClaverWebAdmin)
 * [Message Board](https://github.com/mccolm-robotics/ClaverMessageBoard/wiki)
-* Phone App
+* [Mobile App](https://github.com/mccolm-robotics/Claver-Mobile-App)
+* [AI Assistant](https://github.com/mccolm-robotics/Claver-AI-Assistant)
+* [Social Robot](https://github.com/mccolm-robotics/Maestro-Interactive-Social-Robot)
 
 ***
 
