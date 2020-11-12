@@ -1,4 +1,4 @@
-### Overview of Claver components:
+### Claver Ecosystem:
 * Dispatch Server
 * Web portal
 * Message Board
