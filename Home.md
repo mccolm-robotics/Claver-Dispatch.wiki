@@ -1,3 +1,10 @@
+### Overview of Claver components:
+* Dispatch Server
+* Web portal
+* Message Board
+* Phone App
+
+***
 
 <table role="table">
 <thead>
