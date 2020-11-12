@@ -1,18 +1,20 @@
 ### Claver Ecosystem:
 <table>
-<tr>
-<td>
-* [Dispatch Server](https://github.com/mccolm-robotics/Claver-Dispatch/wiki/Feature-Guide)
-* [Web Portal](https://github.com/mccolm-robotics/ClaverWebAdmin)
-* [Message Board](https://github.com/mccolm-robotics/ClaverMessageBoard/wiki)
-</td>
-<td>
-* [Mobile App](https://github.com/mccolm-robotics/Claver-Mobile-App)
-* [AI Assistant](https://github.com/mccolm-robotics/Claver-AI-Assistant)
-* [Social Robot](https://github.com/mccolm-robotics/Maestro-Interactive-Social-Robot)
-</td>
-</tr>
+<tr><td>
+<ul>
+<li><a href="https://github.com/mccolm-robotics/Claver-Dispatch/wiki/Feature-Guide">Dispatch Server</a></li>
+<li><a href="https://github.com/mccolm-robotics/ClaverWebAdmin">Web Portal</a></li>
+<li><a href="https://github.com/mccolm-robotics/ClaverMessageBoard/wiki">Message Board</a></li>
+</ul>
+</td><td>
+<ul>
+<li><a href="https://github.com/mccolm-robotics/Claver-Mobile-App">Mobile App</a></li>
+<li><a href="https://github.com/mccolm-robotics/Claver-AI-Assistant">AI Assistant</a></li>
+<li><a href="https://github.com/mccolm-robotics/Maestro-Interactive-Social-Robot">Social Robot</a></li>
+</ul>
+</td></tr>
 </table>
+
 ***
 
 <table role="table">
