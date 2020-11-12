@@ -1,5 +1,5 @@
 ### Claver Ecosystem:
-* Dispatch Server
+* [Dispatch Server](https://github.com/mccolm-robotics/Claver-Dispatch/wiki/Feature-Guide)
 * Web portal
 * Message Board
 * Phone App
