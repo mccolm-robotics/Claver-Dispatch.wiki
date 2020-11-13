@@ -1,6 +1,6 @@
 ## Message Transport Structure:
 > To server: {*[channel_type], *[endpoint], [message]} <BR>
-> To client: {[recipient_id], [display_target], [message]}
+> To client: {[route_id], [message]}
 
 _note_: (`*[]` are optional)
 
