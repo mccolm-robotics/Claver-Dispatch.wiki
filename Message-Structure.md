@@ -21,10 +21,13 @@ _example_: `msg = {"type": "state", "property": "users", "values": {"count": 1}}
 
 ### type:
 * **directive**: command actions for the client endpoint 
-> 1. _restart_ 
-* **setting**: configuration values for client object _refresh_interval_
-* **display**: data to be displayed by client endpoints (eg, connected_boards)
-* **request**: (
+> _restart_ 
+* **setting**: configuration values for client object 
+> _refresh_interval_
+* **display**: data to be displayed by client endpoints 
+> _connected_boards_
+* **request**: information to be provided by the user
+> _authorization code_
 
 ### property:
 * **users**: information about users ([dashboard](dashboard-messages))
